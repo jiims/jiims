@@ -29,6 +29,20 @@
     .wave {animation:tide var(--time) ease-in-out var(--phase) infinite alternate}
     .glint {animation:shimmer var(--time) ease-in-out var(--phase) infinite alternate}
   }
+  /* Keep all shapes still in reduced-motion mode. Different light levels
+     along adjacent reflections suggest ripples without moving the scene. */
+  @keyframes starlight {
+    from {opacity:.34}
+    to {opacity:.98}
+  }
+  @keyframes reflectedLight {
+    from {opacity:.28}
+    to {opacity:.95}
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .spark, .dust {animation:starlight var(--time) ease-in-out var(--phase) infinite alternate}
+    .wave, .glint {animation:reflectedLight var(--time) ease-in-out var(--phase) infinite alternate}
+  }
 </style>
 <defs>
 <radialGradient id="halo"><stop stop-color="#ffedc0" stop-opacity=".54"/><stop offset="1" stop-color="#ffc2ca" stop-opacity="0"/></radialGradient>
