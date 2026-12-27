@@ -1,3 +1,3 @@
-![hi im jim — Say yes, then figure it out. Stars twinkle over London as waves of light roll across the Thames.](https://raw.githubusercontent.com/jiims/jiims/5c2b21c98a6fe8ea4586c0254931287fb68991c7/london.svg)
+![hi im jim — animated blue waves made of code characters on black](https://raw.githubusercontent.com/jiims/jiims/41c3a031420a5882c370a28628350bc67497fbb3/waves.svg)
 
 [**jim’s studio ↗**](https://jims.studio)  ·  [writing](https://jims.studio/blog)  ·  [say hi](https://jims.studio/contact)
