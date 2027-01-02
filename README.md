@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jims.studio"><img width="88" height="31" src="assets/web-studio.svg" alt="Jim’s Studio"></a>
-  <a href="https://jims.studio/status"><img width="88" height="31" src="assets/web-status.svg" alt="Status log"></a>
-  <a href="https://cal.com/jiimy/coffee?user=jiimy"><img width="88" height="31" src="assets/web-coffee.svg" alt="Book a coffee chat"></a>
-  <a href="https://jims.studio/contact"><img width="88" height="31" src="assets/web-mail.svg" alt="Say hello"></a>
-  <a href="https://osu.ppy.sh/users/7278512"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/refs/heads/main/assets/web-osu.svg" alt="osu! profile"></a>
+  <a href="https://jims.studio"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/f6b193e01bebc6fe81a4edfd0221582c1d8919f9/assets/web-studio.svg" alt="Jim’s Studio"></a>
+  <a href="https://jims.studio/status"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/f6b193e01bebc6fe81a4edfd0221582c1d8919f9/assets/web-status.svg" alt="Status log"></a>
+  <a href="https://cal.com/jiimy/coffee?user=jiimy"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/f6b193e01bebc6fe81a4edfd0221582c1d8919f9/assets/web-coffee.svg" alt="Book a coffee chat"></a>
+  <a href="https://jims.studio/contact"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/f6b193e01bebc6fe81a4edfd0221582c1d8919f9/assets/web-mail.svg" alt="Say hello"></a>
+  <a href="https://osu.ppy.sh/users/7278512"><img width="88" height="31" src="https://raw.githubusercontent.com/jiims/jiims/f6b193e01bebc6fe81a4edfd0221582c1d8919f9/assets/web-osu.svg" alt="osu! profile"></a>
 </p>
