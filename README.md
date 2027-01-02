@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  piano · golf · trading · games
+  piano · golf · trading · league
 </p>
 
 <p align="center">
