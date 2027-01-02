@@ -1,6 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="180" height="22" viewBox="0 0 180 22" shape-rendering="crispEdges"><title>hello stranger!</title>
 <style>
-@media(prefers-reduced-motion:no-preference){.glow{animation:glow 2.2s steps(3) infinite alternate}.flick{animation:glow 1.3s steps(2) infinite alternate}}@keyframes glow{from{opacity:.35}to{opacity:1}}
+/* Eight stepped poses. Switch whole pixels on and off around a fixed centre. */
+.star{--phase:0ms}
+.star.east{--phase:calc(var(--frame) * -3)}
+.star path{animation:shine calc(var(--frame) * 8) steps(1,end) var(--phase) infinite}
+.star .arms{animation-name:reach}
+.star .points{animation-name:points}
+.star .flare{animation-name:flare}
+.star .glint{animation-name:glint}
+.star .glint-tips{animation-name:glint-tips}
+@keyframes shine{0%,87.5%,100%{opacity:.72}12.5%,62.5%{opacity:.9}25%,50%{opacity:1}75%{opacity:.8}}
+@keyframes reach{0%,75%,100%{opacity:0}12.5%,62.5%{opacity:1}}
+@keyframes points{0%,62.5%,100%{opacity:0}25%,50%{opacity:1}}
+@keyframes flare{0%,50%,100%{opacity:0}37.5%{opacity:1}}
+@keyframes glint{0%,100%{opacity:1}12.5%,50%{opacity:0}62.5%{opacity:.75}75%{opacity:1}}
+@keyframes glint-tips{0%,12.5%,100%{opacity:0}75%{opacity:.8}87.5%{opacity:1}}
 svg{--frame:140ms}
 @media(prefers-reduced-motion:reduce){svg{--frame:190ms}}
 .swim{--offset:0s}.swim.right{--offset:calc(var(--frame) * -5)}
@@ -61,7 +75,29 @@ svg{--frame:140ms}
   <g class="fork"><rect x="2" y="3" width="1" height="1" fill="#5378bf" /><rect x="2" y="4" width="1" height="1" fill="#ff693d" /><rect x="2" y="5" width="1" height="1" fill="#fff7df" /><rect x="2" y="7" width="1" height="1" fill="#fff7df" /><rect x="2" y="8" width="1" height="1" fill="#ff693d" /><rect x="2" y="9" width="1" height="1" fill="#5378bf" /></g>
   <g class="fin"><rect x="12" y="9" width="1" height="1" fill="#ff693d" /><rect x="13" y="9" width="1" height="1" fill="#a8daff" /><rect x="14" y="9" width="1" height="1" fill="#a8daff" /><rect x="15" y="9" width="1" height="1" fill="#5378bf" /></g>
   <g class="tip"><rect x="13" y="10" width="1" height="1" fill="#5378bf" /><rect x="14" y="10" width="1" height="1" fill="#a8daff" /></g>
-</g></g><g transform="translate(38 8)" class="glow"><path fill="#7ecbff" d="M0-2h1v2h2v1h-2v2h-1v-2h-2v-1h2Z" /></g><g transform="translate(141 13)" class="glow"><path fill="#ef98ff" d="M0-2h1v2h2v1h-2v2h-1v-2h-2v-1h2Z" /></g>
+</g></g>
+<g class="star west" transform="translate(39 8)">
+  <path fill="#ffe354" d="M0-1h1v1h1v1H1v1H0V1h-1V0h1Z"/>
+  <path class="arms" fill="#ffda36" d="M0-2h1v1H0zM0 2h1v1H0zM-2 0h1v1h-1zM2 0h1v1H2z"/>
+  <path class="points" fill="#ffcc29" d="M0-3h1v1H0zM0 3h1v1H0zM-3 0h1v1h-1zM3 0h1v1H3zM-1-1h3v3h-3z"/>
+  <path class="flare" fill="#ffeb62" d="M0-4h1v1H0zM0 4h1v1H0zM0-2h1v5H0zM-2 0h5v1h-5z" fill-rule="nonzero"/>
+  <path fill="#fff9b5" d="M0 0h1v1H0z"/>
+  <g transform="translate(-2 -5)">
+    <path class="glint" fill="#ffe65b" d="M0 0h1v1H0z"/>
+    <path class="glint-tips" fill="#ffd537" d="M-1 0h1v1h-1zM1 0h1v1H1zM0-1h1v1H0zM0 1h1v1H0z"/>
+  </g>
+</g>
+<g class="star east" transform="translate(140 13)">
+  <path fill="#ffe354" d="M0-1h1v1h1v1H1v1H0V1h-1V0h1Z"/>
+  <path class="arms" fill="#ffda36" d="M0-2h1v1H0zM0 2h1v1H0zM-2 0h1v1h-1zM2 0h1v1H2z"/>
+  <path class="points" fill="#ffcc29" d="M0-3h1v1H0zM0 3h1v1H0zM-3 0h1v1h-1zM3 0h1v1H3zM-1-1h3v3h-3z"/>
+  <path class="flare" fill="#ffeb62" d="M0-4h1v1H0zM0 4h1v1H0zM0-2h1v5H0zM-2 0h5v1h-5z" fill-rule="nonzero"/>
+  <path fill="#fff9b5" d="M0 0h1v1H0z"/>
+  <g transform="translate(2 5)">
+    <path class="glint" fill="#ffe65b" d="M0 0h1v1H0z"/>
+    <path class="glint-tips" fill="#ffd537" d="M-1 0h1v1h-1zM1 0h1v1H1zM0-1h1v1H0zM0 1h1v1H0z"/>
+  </g>
+</g>
 <defs>
   <g id="bubble-seed"><path fill="#edffff" d="M0 0h1v1h-1z"/></g>
   <g id="bubble-bead"><path fill="#edffff" d="M0 0h1v1h-1z"/><path fill="#55ccff" d="M1 0h1v1h-1zM0 1h1v1h-1z"/><path fill="#568bd6" d="M1 1h1v1h-1z"/></g>
@@ -101,5 +137,5 @@ svg{--frame:140ms}
 </defs>
 <g clip-path="url(#air)"><g class="bubbles left"><use href="#puffs"/></g></g>
 <g transform="translate(180 0) scale(-1 1)"><g clip-path="url(#air)"><g class="bubbles right"><use href="#puffs"/></g></g></g>
-<rect x="35" y="4" width="2" height="2" fill="#6ca1ff" class="flick"/><rect x="144" y="16" width="2" height="2" fill="#8dceff" class="flick"/>
+
 </svg>
