@@ -1,7 +1,7 @@
 ![hi im jim — animated blue waves made of code characters on black](https://raw.githubusercontent.com/jiims/jiims/432dee8d7c613d884bc6695a2d7403200fd86bac/assets/waves.svg)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiims/jiims/0028fdc39990ef42aea24c24bc51734cf6116965/assets/web-hello.svg" width="360" alt="hello stranger!">
+  <img src="https://raw.githubusercontent.com/jiims/jiims/e2085424577843d0f2c29c4553608f7a83571b5c/assets/web-hello.svg" width="360" alt="hello stranger!">
 </p>
 
 <p align="center">
